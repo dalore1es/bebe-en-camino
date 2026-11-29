@@ -426,11 +426,6 @@ footer{font-size:.85rem;color:var(--muted);border-top:1px solid var(--line);padd
 .il-ejercicios .il-moves span{font-size:.9rem;color:var(--ink);line-height:1.2}
 .il-ejercicios p.pic{margin:0}
 .il-ejercicios .il-sep{border-top:1px solid var(--line);padding-top:10px}
-.il-rebozo .il-key{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:center;font-size:.9rem;color:var(--muted)}
-.il-rebozo .il-dot{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:5px}
-.il-rebozo .il-tag{display:inline-block;margin-top:2px;padding:2px 10px;border-radius:99px;font-size:.85rem;font-weight:700;background:var(--warm-soft);color:var(--ink)}
-.il-rebozo .il-small{border-top:1px solid var(--line);padding-top:12px;max-width:420px;margin:0 auto}
-.il-rebozo .il-small svg{max-width:220px}
 .il-medicamentos-temperatura .rowlab{margin-top:4px}
 .il-medicamentos-temperatura .pics{margin-bottom:6px}
 .il-medicamentos-temperatura .pic span{color:var(--ink)}
@@ -814,6 +809,43 @@ a.xref{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
 .il-mastitis .il-mastitis-steps li{border-left-width:3px}
 .il-mastitis .il-mastitis-steps li.lv2{border-left-width:7px}
 .il-mastitis .il-mastitis-steps li.lv3{border-left-width:11px;border-left-style:double}
+/* rbz-start */
+.il-rbz-zonas ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.il-rbz-zonas li{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px;display:flex;flex-direction:column;gap:4px;text-align:center}
+.il-rbz-zonas svg{max-width:84px;margin:0 auto}
+.il-rbz-zonas b{font-size:.95rem;color:var(--ink)}
+.il-rbz-zonas span{font-size:.88rem;line-height:1.3;color:var(--ink)}
+@media (min-width:640px){.il-rbz-zonas ol{grid-template-columns:repeat(4,1fr)}}
+.il-rbz-presion .scale{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.il-rbz-presion .lv{border-radius:10px;padding:8px 10px;display:grid;grid-template-columns:auto 1fr;gap:2px 8px;align-items:center;border:2px solid var(--line);background:var(--bg)}
+.il-rbz-presion .lv i{grid-row:span 2;font-style:normal;font-weight:700;width:26px;height:26px;line-height:26px;text-align:center;border-radius:50%;color:var(--surface);background:var(--ok)}
+.il-rbz-presion .l1 i{opacity:.55}.il-rbz-presion .l2 i{opacity:.8}
+.il-rbz-presion .lx{border-color:var(--alarm);background:var(--alarm-soft)}
+.il-rbz-presion .lx i{background:var(--alarm)}
+.il-rbz-presion .lv b{font-size:.95rem;color:var(--ink)}
+.il-rbz-presion .lv span{font-size:.86rem;line-height:1.3;color:var(--ink)}
+@media (min-width:640px){.il-rbz-presion .scale{grid-template-columns:repeat(4,1fr)}}
+.il-rbz h4{display:flex;align-items:center;gap:8px;margin:0;font-family:var(--display);font-size:1.05rem;color:var(--ink)}
+.il-rbz h4 i{flex:none;font-style:normal;width:26px;height:26px;line-height:26px;text-align:center;border-radius:50%;background:var(--warm);color:var(--surface);font-size:.95rem}
+.il-rbz .il-rbz-key{display:flex;flex-wrap:wrap;gap:4px 14px;margin:0;font-size:.85rem;color:var(--muted)}
+.il-rbz .il-rbz-key i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.il-rbz .views{display:grid;grid-template-columns:1fr;gap:8px;align-items:center}
+.il-rbz .v-main svg{max-width:420px;margin:0 auto}
+.il-rbz .v-inset{display:grid;grid-template-columns:110px 1fr;gap:10px;align-items:center;background:var(--bg);border-radius:10px;padding:6px 10px}
+.il-rbz .v-inset span{font-size:.88rem;line-height:1.3;color:var(--ink)}
+@media (min-width:640px){.il-rbz .views{grid-template-columns:2fr 1fr}.il-rbz .v-inset{grid-template-columns:1fr;text-align:center}.il-rbz .v-inset svg{max-width:150px;margin:0 auto}}
+.il-rbz dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 10px;font-size:.93rem;line-height:1.35}
+.il-rbz dt{font-weight:700;color:var(--warm)}
+.il-rbz dd{margin:0;color:var(--ink)}
+@media (max-width:420px){.il-rbz dl{grid-template-columns:1fr;gap:1px}.il-rbz dd{margin-bottom:6px}}
+.il-rbz .il-rbz-tag{margin:0;padding:6px 10px;border-radius:8px;background:var(--warm-soft);font-size:.86rem;font-weight:700;color:var(--ink);line-height:1.3}
+.il-rbz-senales .chips{list-style:none;margin:0;padding:0!important;display:flex;flex-direction:row;flex-wrap:wrap;gap:6px;justify-content:center}
+.il-rbz-senales .chips li{width:auto;margin:0;padding:4px 12px;border-radius:99px;border:2px solid var(--line);font-weight:700;font-size:.92rem;color:var(--ink);background:var(--bg)}
+.il-rbz-senales .chips .ok{border-color:var(--ok);background:var(--ok-soft)}
+.il-rbz-senales .chips .stop{border-color:var(--alarm);background:var(--alarm-soft)}
+.rbz-tbl{min-width:0}
+.il-rbz-senales p{margin:0;font-size:.93rem;color:var(--ink)}
+/* rbz-end */
 .il-reloj .map{position:relative;max-width:340px;margin:0 auto;width:100%}
 .il-reloj .map span{position:absolute;transform:translate(-50%,-50%);font-size:15px;font-weight:700;color:var(--ink);line-height:1;white-space:nowrap}
 .il-reloj .map .hr{font-size:16px}
@@ -1359,84 +1391,157 @@ P("contrapresion","b1","Masaje, contrapresión y calor",4,"p2",`
 <p class="note">Una revisión Cochrane (2018) concluyó que el masaje puede reducir el dolor en la dilatación, con estudios de calidad baja. El rebozo tiene su propia píldora.</p>
 <div class="practice"><p>Elegid un momento tranquilo, probad cada técnica dos o tres minutos y que ella os diga qué le alivia. El día del parto no habrá tiempo para experimentar.</p></div>`);
 
-P("rebozo","b1","El rebozo, paso a paso",6,"p2",`
-<p class="lead">El rebozo es un chal largo y resistente de tradición mexicana. Muchas matronas lo usan en el embarazo y el parto para relajar, aliviar la espalda y acompañar el movimiento de la pelvis. Necesitáis un rebozo o un fular de tejido firme de unos 2,5–3 metros.</p>
-<div class="callout"><strong>Antes de usarlo, consultad a vuestra matrona.</strong> No se usa si hay placenta previa o sangrado, contracciones antes de tiempo, la bolsa rota o cualquier complicación. Lo ideal es aprenderlo en una clase de preparación al parto.</div>
-<figure class="il-rebozo">
-<p class="il-key"><span><i class="il-dot" style="background:var(--accent)"></i>Ella</span><span><i class="il-dot" style="background:var(--warm)"></i>Tú y el rebozo</span></p>
-<div class="pics wide">
-<div class="pic"><b>1 · Manteo de cadera a cuatro patas</b>
-<svg viewBox="0 0 240 200" role="img" aria-label="Vista de lado. Ella a cuatro patas, con la cabeza y los brazos apoyados en la pelota. El rebozo pasa ancho por debajo de la barriga y sus dos extremos suben hasta las manos de la pareja, que está de pie detrás de ella. Una flecha doble indica un vaivén suave de lado a lado.">
-<rect x="4" y="189" width="232" height="3" rx="1.5" style="fill:var(--line)"/>
-<circle cx="40" cy="160" r="29" stroke-width="2.5" style="fill:var(--surface);stroke:var(--muted)"/>
-<path d="M18 152 Q40 144 62 152" fill="none" stroke-width="2" style="stroke:var(--muted)"/>
-<circle cx="52" cy="119" r="12" style="fill:var(--accent)"/>
-<path d="M82 126 L60 142" stroke-width="13" stroke-linecap="round" style="stroke:var(--accent)"/>
-<path d="M72 112 Q112 100 150 108 L156 132 Q120 176 82 138 Z" style="fill:var(--accent)"/>
-<path d="M148 122 L148 184 L180 186" fill="none" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--accent)"/>
-<g fill="none" stroke-linecap="round" style="stroke:var(--warm)">
-<path d="M94 140 L188 96" stroke-width="5"/>
-<path d="M146 136 L192 104" stroke-width="5"/>
-<path d="M90 142 Q120 178 150 138" stroke-width="12"/>
-</g>
-<circle cx="212" cy="34" r="12" style="fill:var(--warm)"/>
-<path d="M199 50 Q212 46 225 50 L224 120 L200 120 Z" style="fill:var(--warm)"/>
-<g stroke-width="11" stroke-linecap="round" style="stroke:var(--warm)"><path d="M206 120 L204 187"/><path d="M219 120 L222 187"/><path d="M203 58 L190 98"/></g>
-<circle cx="190" cy="100" r="7" style="fill:var(--warm)"/>
-<g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--ink)">
-<path d="M160 66 Q180 56 200 66" transform="translate(-26 8)"/>
-<path d="M140 68 L134 74 L142 78"/><path d="M174 68 L180 74 L172 78"/>
-</g>
-</svg>
-<span>El rebozo pasa <b>por debajo de la barriga, ancho y sin pliegues</b>. Tú, <b>de pie detrás</b>, con un extremo en cada mano. Levanta lo justo y haz un <b>vaivén suave de lado a lado</b>, alternando las manos.</span>
-<span class="il-tag">1 a 3 minutos · para despacio</span></div>
-<div class="pic"><b>2 · Sostén de la barriga de pie</b>
-<svg viewBox="0 0 240 200" role="img" aria-label="Vista de lado. Ella de pie, inclinada hacia delante con las manos apoyadas en la cama. La pareja, detrás, sujeta el rebozo que pasa por debajo de la barriga y levanta suavemente su peso hacia arriba, sin balancear.">
-<rect x="4" y="189" width="232" height="3" rx="1.5" style="fill:var(--line)"/>
-<rect x="6" y="118" width="70" height="22" rx="5" style="fill:var(--line)"/>
-<g stroke-width="6" stroke-linecap="round" style="stroke:var(--line)"><path d="M14 140 L14 188"/><path d="M68 140 L68 188"/></g>
-<circle cx="78" cy="68" r="12" style="fill:var(--accent)"/>
-<path d="M94 82 L64 114" stroke-width="12" stroke-linecap="round" style="stroke:var(--accent)"/>
-<path d="M90 76 Q114 72 136 92 L136 112 Q116 140 98 108 Z" style="fill:var(--accent)"/>
-<g stroke-width="14" stroke-linecap="round" style="stroke:var(--accent)"><path d="M128 106 L124 186"/><path d="M134 106 L142 186"/></g>
-<g fill="none" stroke-linecap="round" style="stroke:var(--warm)">
-<path d="M104 112 L176 96" stroke-width="5"/>
-<path d="M134 112 L178 104" stroke-width="5"/>
-<path d="M100 114 Q118 136 136 110" stroke-width="12"/>
-</g>
-<circle cx="204" cy="40" r="12" style="fill:var(--warm)"/>
-<path d="M191 56 Q204 52 217 56 L216 122 L192 122 Z" style="fill:var(--warm)"/>
-<g stroke-width="11" stroke-linecap="round" style="stroke:var(--warm)"><path d="M198 122 L196 187"/><path d="M211 122 L214 187"/><path d="M195 64 L180 98"/></g>
-<circle cx="179" cy="100" r="7" style="fill:var(--warm)"/>
-<g fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--ink)"><path d="M100 160 L100 134"/><path d="M92 142 L100 133 L108 142"/></g>
-</svg>
-<span>Ella se apoya en la cama o en una encimera. Tú, <b>detrás</b>, con el rebozo bajo la barriga y los extremos en tus manos o cruzados a tu espalda. <b>Levanta suavemente</b> el peso de la barriga.</span>
-<span class="il-tag">Sin balancear</span></div>
-</div>
-<div class="pic il-small"><b>3 · Como apoyo para empujar</b>
-<svg viewBox="0 0 220 110" role="img" aria-label="Ella tira de un extremo del rebozo y la pareja sujeta firme el otro extremo, con la tela tensa entre los dos.">
-<circle cx="34" cy="34" r="12" style="fill:var(--accent)"/>
-<path d="M14 108 Q14 52 34 50 Q54 52 56 108 Z" style="fill:var(--accent)"/>
-<path d="M46 64 L70 62" stroke-width="10" stroke-linecap="round" style="stroke:var(--accent)"/>
-<path d="M72 62 L170 60" stroke-width="7" stroke-linecap="round" style="stroke:var(--warm)"/>
-<circle cx="186" cy="28" r="12" style="fill:var(--warm)"/>
-<path d="M174 44 Q186 40 198 44 L200 108 L172 108 Z" style="fill:var(--warm)"/>
-<path d="M178 54 L168 60" stroke-width="10" stroke-linecap="round" style="stroke:var(--warm)"/>
-<g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--ink)"><path d="M100 80 L74 80"/><path d="M82 74 L74 80 L82 86"/></g>
-</svg>
-<span>En el expulsivo, <b>si el equipo lo permite</b>: ella tira de un extremo y tú <b>sujetas firme</b> el otro.</span></div>
-<figcaption>Antes de probarlo, consultad a vuestra matrona. Ella marca la intensidad; parad si hay dolor, mareo o molestia, si no se relaja o si notáis contracciones nuevas o pérdidas.</figcaption>
-</figure>
-<h3>1 · Manteo de cadera a cuatro patas</h3>
-<ol class="steps"><li>Ella a cuatro patas, con la cabeza y los brazos apoyados en cojines o en la pelota.</li><li>Pasas el rebozo por debajo de la barriga, que quede ancho y sin pliegues, y sujetas un extremo en cada mano, de pie detrás de ella.</li><li>Levantas lo justo para que note el peso de la barriga sujeto.</li><li>Haces un vaivén lateral suave y rítmico, alternando las manos, de 1 a 3 minutos.</li><li>Paras despacio, bajando el peso poco a poco.</li></ol>
-<h3>2 · Sostén de la barriga de pie</h3>
-<ol class="steps"><li>Ella de pie, inclinada hacia delante y apoyada en la cama o en una encimera.</li><li>Tú detrás, con el rebozo bajo la barriga y los extremos cruzados a tu espalda o en tus manos.</li><li>Levantas suavemente el peso de la barriga durante la contracción o unos minutos, sin balancear. Alivia la zona lumbar.</li></ol>
-<h3>3 · Como apoyo para empujar</h3><p>En el expulsivo, si el equipo lo permite, ella tira de un extremo mientras tú sujetas firme el otro. Le da algo de lo que tirar al empujar.</p>
-<div class="dos"><div class="yes"><h3>Cómo saber si va bien</h3><ul><li>Ella suelta la respiración y relaja la cara.</li><li>El movimiento es suave, como mecer.</li><li>Ella marca la intensidad.</li></ul></div><div class="no"><h3>Parad si</h3><ul><li>Hay dolor, mareo o molestia.</li><li>Ella no se relaja.</li><li>Notáis contracciones nuevas o pérdidas.</li></ul></div></div>
-<h3>¿Qué dice la evidencia?</h3>
-<div class="callout info"><p>Un ensayo en Turquía con 113 mujeres en su primer parto (publicado en 2024) y una revisión de 2026 encontraron <strong>menos dolor percibido</strong> durante la fase activa y una mejor experiencia del parto con el rebozo. Los estudios son pequeños y de pocos países: es una técnica segura en manos formadas y agradable para muchas mujeres, pero no hay pruebas sólidas de que acorte el parto ni de que cambie la posición del bebé. Si el bebé viene de nalgas, el rebozo no sustituye a lo que os proponga el equipo.</p></div>
-<div class="practice"><p>Probad la técnica 1 y la 2 en una sesión tranquila, dos o tres minutos cada una. Que ella os diga cuál le alivia más.</p></div>
-<p class="src">Fuentes: Tandoğan y Oskay, Medicine 2024 (ensayo aleatorizado); revisión sistemática en International Journal of Women's Health, 2026; Iversen y col., 2017 (experiencia de las mujeres).</p>`);
+P("rebozo","b1","El rebozo, paso a paso",8,"p2",`
+<p class="lead">El rebozo es un chal largo de tradición mexicana. Con él, la pareja sostiene y mece la tripa o las caderas de la mujer para que relaje la musculatura y esté más cómoda en el embarazo y en el parto. Aquí tenéis las cuatro técnicas que describen las matronas del NHS británico, con dónde va la tela, cuánta fuerza hacer y qué debe notar ella.</p>
+<div class="callout info"><strong>Qué dice la evidencia.</strong> Un ensayo con 113 mujeres en su primer parto (Turquía, 2024) y una revisión de 10 estudios (2026) encontraron <strong>menos dolor percibido</strong> y una mejor experiencia del parto con el rebozo, sobre todo en la fase activa. Son estudios pequeños, la mayoría sin grupo de control aleatorio, y de pocos países. No se han descrito daños cuando se hace con suavidad. <strong>No está demostrado</strong> que acorte el parto ni que haga girar al bebé: hay un ensayo en marcha que lo estudia.</div>
+<h3>Qué tela usar</h3>
+<ul><li><strong>Un rebozo</strong> o cualquier tela larga y firme de unos 70 cm de ancho y al menos 2 metros de largo: que dé la vuelta al cuerpo y sobre para agarrar.</li><li>Sirven una <strong>sábana de algodón</strong>, una manta fina o un fular o pareo largo de tejido firme.</li><li>Evitad las telas <strong>brillantes o resbaladizas</strong> (pashmina, seda, satén): se escurren y funcionan peor.</li><li>Si es demasiado ancha para la tripa, doblada a lo largo.</li></ul>
+<h3>Por dónde pasa la tela</h3>
+<figure class="il-rbz-zonas"><ol><li><svg viewBox="0 0 100 204" role="img" aria-label="Silueta de perfil: la franja de tela cubre toda la tripa por delante, desde debajo del pecho hasta encima del pubis.">
+<defs><clipPath id="rbzc1"><path d="M44 34 C40 50 38 80 40 104 C34 116 32 132 42 142 L44 196 L52 196 L53 152 L56 196 L64 196 L60 140 C62 136 66 134 70 130 C90 116 92 82 66 70 C70 64 70 54 62 48 L56 36 Z"/></clipPath></defs>
+<circle cx="52" cy="20" r="13" style="fill:var(--accent-soft);stroke:var(--accent);stroke-width:2"/>
+<path d="M44 34 C40 50 38 80 40 104 C34 116 32 132 42 142 L44 196 L52 196 L53 152 L56 196 L64 196 L60 140 C62 136 66 134 70 130 C90 116 92 82 66 70 C70 64 70 54 62 48 L56 36 Z" style="fill:var(--accent-soft);stroke:var(--accent);stroke-width:2"/>
+<rect x="50" y="68" width="50" height="66" clip-path="url(#rbzc1)" style="fill:var(--warm)"/>
+<line x1="48" y1="68" x2="96" y2="68" style="stroke:var(--ink);stroke-width:1.5;stroke-dasharray:3 3"/>
+<line x1="48" y1="134" x2="96" y2="134" style="stroke:var(--ink);stroke-width:1.5;stroke-dasharray:3 3"/>
+</svg><b>1 · Tamizado</b><span>Toda la tripa, de arriba abajo: desde debajo del pecho hasta encima del pubis.</span></li><li><svg viewBox="0 0 100 204" role="img" aria-label="Silueta de perfil: la franja de tela cubre los glúteos por detrás, de las caderas hasta debajo del culo.">
+<defs><clipPath id="rbzc2"><path d="M44 34 C40 50 38 80 40 104 C34 116 32 132 42 142 L44 196 L52 196 L53 152 L56 196 L64 196 L60 140 C62 136 66 134 70 130 C90 116 92 82 66 70 C70 64 70 54 62 48 L56 36 Z"/></clipPath></defs>
+<circle cx="52" cy="20" r="13" style="fill:var(--accent-soft);stroke:var(--accent);stroke-width:2"/>
+<path d="M44 34 C40 50 38 80 40 104 C34 116 32 132 42 142 L44 196 L52 196 L53 152 L56 196 L64 196 L60 140 C62 136 66 134 70 130 C90 116 92 82 66 70 C70 64 70 54 62 48 L56 36 Z" style="fill:var(--accent-soft);stroke:var(--accent);stroke-width:2"/>
+<rect x="0" y="108" width="52" height="42" clip-path="url(#rbzc2)" style="fill:var(--warm)"/>
+<line x1="4" y1="108" x2="52" y2="108" style="stroke:var(--ink);stroke-width:1.5;stroke-dasharray:3 3"/>
+<line x1="4" y1="150" x2="52" y2="150" style="stroke:var(--ink);stroke-width:1.5;stroke-dasharray:3 3"/>
+</svg><b>2 · Manzano</b><span>Los dos glúteos enteros; los extremos, a la altura de las caderas.</span></li><li><svg viewBox="0 0 100 204" role="img" aria-label="Silueta de perfil: la franja de tela cubre la espalda desde la línea del sujetador hasta justo debajo del culo.">
+<defs><clipPath id="rbzc3"><path d="M44 34 C40 50 38 80 40 104 C34 116 32 132 42 142 L44 196 L52 196 L53 152 L56 196 L64 196 L60 140 C62 136 66 134 70 130 C90 116 92 82 66 70 C70 64 70 54 62 48 L56 36 Z"/></clipPath></defs>
+<circle cx="52" cy="20" r="13" style="fill:var(--accent-soft);stroke:var(--accent);stroke-width:2"/>
+<path d="M44 34 C40 50 38 80 40 104 C34 116 32 132 42 142 L44 196 L52 196 L53 152 L56 196 L64 196 L60 140 C62 136 66 134 70 130 C90 116 92 82 66 70 C70 64 70 54 62 48 L56 36 Z" style="fill:var(--accent-soft);stroke:var(--accent);stroke-width:2"/>
+<rect x="0" y="56" width="50" height="92" clip-path="url(#rbzc3)" style="fill:var(--warm)"/>
+<line x1="4" y1="56" x2="50" y2="56" style="stroke:var(--ink);stroke-width:1.5;stroke-dasharray:3 3"/>
+<line x1="4" y1="148" x2="50" y2="148" style="stroke:var(--ink);stroke-width:1.5;stroke-dasharray:3 3"/>
+</svg><b>3 · De pie</b><span>La espalda, desde la línea del sujetador hasta justo debajo del culo.</span></li><li><svg viewBox="0 0 100 204" role="img" aria-label="Silueta de perfil: la franja de tela cubre desde la cintura hasta justo debajo del culo, por detrás.">
+<defs><clipPath id="rbzc4"><path d="M44 34 C40 50 38 80 40 104 C34 116 32 132 42 142 L44 196 L52 196 L53 152 L56 196 L64 196 L60 140 C62 136 66 134 70 130 C90 116 92 82 66 70 C70 64 70 54 62 48 L56 36 Z"/></clipPath></defs>
+<circle cx="52" cy="20" r="13" style="fill:var(--accent-soft);stroke:var(--accent);stroke-width:2"/>
+<path d="M44 34 C40 50 38 80 40 104 C34 116 32 132 42 142 L44 196 L52 196 L53 152 L56 196 L64 196 L60 140 C62 136 66 134 70 130 C90 116 92 82 66 70 C70 64 70 54 62 48 L56 36 Z" style="fill:var(--accent-soft);stroke:var(--accent);stroke-width:2"/>
+<rect x="0" y="96" width="50" height="52" clip-path="url(#rbzc4)" style="fill:var(--warm)"/>
+<line x1="4" y1="96" x2="50" y2="96" style="stroke:var(--ink);stroke-width:1.5;stroke-dasharray:3 3"/>
+<line x1="4" y1="148" x2="50" y2="148" style="stroke:var(--ink);stroke-width:1.5;stroke-dasharray:3 3"/>
+</svg><b>4 · Sentada</b><span>Desde la cintura hasta justo debajo del culo.</span></li></ol>
+<figcaption>En naranja, lo que cubre la tela en cada técnica. Siempre bien extendida, sin bolsas ni pliegues: una tela floja roza y no sostiene.</figcaption></figure>
+<h3>Cuánta presión</h3>
+<figure class="il-rbz-presion"><div class="scale" role="img" aria-label="Escala de presión en cuatro niveles: 1, tensión justa: la tela tensa, sin holgura. 2, sostener: la tela recoge parte del peso. 3, firme: la tela abraza y aprieta. Y en rojo: levantar el cuerpo, dar tirones o sacudir fuerte, nunca.">
+<div class="lv l1"><i>1</i><b>Tensión justa</b><span>La tela tensa, sin holgura. Nada más.</span></div>
+<div class="lv l2"><i>2</i><b>Sostener</b><span>La tela recoge parte del peso, como una hamaca.</span></div>
+<div class="lv l3"><i>3</i><b>Firme</b><span>Abraza y aprieta, sin hacer daño.</span></div>
+<div class="lv lx"><i>✕</i><b>Nunca</b><span>Levantarla, dar tirones o sacudir fuerte.</span></div></div>
+<figcaption>Cada técnica indica su nivel. Empezad siempre por debajo y subid solo si ella lo pide. El movimiento se hace con los brazos, no con la espalda: tú, con las rodillas un poco flexionadas y muy cerca de ella.</figcaption></figure>
+<h3>Las cuatro técnicas</h3>
+<figure class="il-rbz"><h4><i>1</i>Tamizado de la tripa, a cuatro patas</h4>
+<p class="il-rbz-key"><span><i style="background:var(--accent)"></i>Ella</span><span><i style="background:var(--muted)"></i>Tú</span><span><i style="background:var(--warm)"></i>La tela</span></p>
+<div class="views"><div class="v-main"><svg viewBox="0 30 320 180" role="img" aria-label="Vista de lado. Ella a cuatro patas con la tripa colgando relajada. La tela pasa por debajo de toda la tripa, como una hamaca, y sus dos extremos suben hasta las manos de la pareja, que está de pie justo detrás de sus caderas con las rodillas un poco flexionadas. Una flecha doble vertical junto a las manos indica que suben y bajan alternándose.">
+<defs><marker id="rbz1-a" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--ink)"/></marker></defs><rect x="4" y="200" width="312" height="3" rx="1.5" style="fill:var(--line)"/>
+<path d="M214 128 L222 164 L216 199" style="fill:none;stroke:var(--muted);stroke-width:12;stroke-linecap:round;stroke-linejoin:round"/>
+<circle cx="66" cy="108" r="13" style="fill:var(--accent)"/><path d="M82 120 L168 120" style="fill:none;stroke:var(--accent);stroke-width:26;stroke-linecap:round;stroke-linejoin:round"/><ellipse cx="126" cy="140" rx="36" ry="23" style="fill:var(--accent)"/><path d="M86 126 L84 197" style="fill:none;stroke:var(--accent);stroke-width:11;stroke-linecap:round;stroke-linejoin:round"/><path d="M168 126 L172 196" style="fill:none;stroke:var(--accent);stroke-width:16;stroke-linecap:round;stroke-linejoin:round"/><path d="M172 196 L224 197" style="fill:none;stroke:var(--accent);stroke-width:12;stroke-linecap:round;stroke-linejoin:round"/>
+<path d="M92 136 Q126 190 160 136" style="fill:none;stroke:var(--warm);stroke-width:12;stroke-linecap:round;stroke-linejoin:round"/>
+<path d="M96 134 L160 84" style="fill:none;stroke:var(--warm);stroke-width:5;stroke-linecap:round;stroke-linejoin:round"/><path d="M158 132 L163 84" style="fill:none;stroke:var(--warm);stroke-width:5;stroke-linecap:round;stroke-linejoin:round"/>
+<path d="M210 128 L200 164 L204 199" style="fill:none;stroke:var(--muted);stroke-width:13;stroke-linecap:round;stroke-linejoin:round"/>
+<path d="M210 128 L198 72" style="fill:none;stroke:var(--muted);stroke-width:24;stroke-linecap:round;stroke-linejoin:round"/>
+<circle cx="194" cy="50" r="12" style="fill:var(--muted)"/>
+<path d="M196 80 L178 104 L162 86" style="fill:none;stroke:var(--muted);stroke-width:9;stroke-linecap:round;stroke-linejoin:round"/>
+<circle cx="162" cy="84" r="6" style="fill:var(--muted)"/>
+<path d="M138 58 L138 100" style="fill:none;stroke:var(--ink);stroke-width:3;stroke-linecap:round;stroke-linejoin:round" marker-end="url(#rbz1-a)" marker-start="url(#rbz1-a)"/>
+</svg></div><div class="v-inset"><svg viewBox="0 0 160 150" role="img" aria-label="Vista desde detrás, en esquema: la tripa cuelga dentro de la tela como en una hamaca. La mano izquierda sube mientras la derecha baja, y luego al revés.">
+<defs><marker id="rbz1-b" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--ink)"/></marker></defs>
+<rect x="28" y="22" width="104" height="22" rx="11" style="fill:var(--accent)"/>
+<ellipse cx="80" cy="70" rx="36" ry="30" style="fill:var(--accent)"/>
+<path d="M40 60 Q80 132 120 60" style="fill:none;stroke:var(--warm);stroke-width:10;stroke-linecap:round;stroke-linejoin:round"/>
+<path d="M40 60 L26 18" style="fill:none;stroke:var(--warm);stroke-width:5;stroke-linecap:round;stroke-linejoin:round"/><path d="M120 60 L134 18" style="fill:none;stroke:var(--warm);stroke-width:5;stroke-linecap:round;stroke-linejoin:round"/>
+<circle cx="25" cy="14" r="7" style="fill:var(--muted)"/><circle cx="135" cy="14" r="7" style="fill:var(--muted)"/>
+<path d="M12 40 L12 6" style="fill:none;stroke:var(--ink);stroke-width:3;stroke-linecap:round;stroke-linejoin:round" marker-end="url(#rbz1-b)"/><path d="M148 6 L148 40" style="fill:none;stroke:var(--ink);stroke-width:3;stroke-linecap:round;stroke-linejoin:round" marker-end="url(#rbz1-b)"/>
+</svg><span>Desde detrás: una mano sube mientras la otra baja.</span></div></div>
+<dl><dt>Ella</dt><dd>A cuatro patas en una esterilla o en la cama, con la tripa colgando relajada. Si se le cansan las muñecas, que apoye los antebrazos en cojines o en la pelota.</dd><dt>La tela</dt><dd>Por debajo de la tripa, que quede <b>toda dentro</b>, de arriba abajo, como en una hamaca. Quita las bolsas antes de empezar.</dd><dt>Tú</dt><dd>De pie, <b>pegado a sus caderas</b>, un extremo en cada mano y las rodillas un poco flexionadas. Así cuidas tu espalda.</dd><dt>Movimiento</dt><dd>Levanta muy poco y <b>alterna las manos</b>: sube una mientras baja la otra, lento, como mecer. Es un balanceo de lado a lado, no un tirón.</dd><dt>Presión</dt><dd><b>Nivel 2</b>: la tela sostiene parte del peso de la tripa, sin levantarla.</dd><dt>Ella debería notar</dt><dd>La tripa sujeta y mecida, los abdominales que se sueltan y la respiración más lenta.</dd></dl><p class="il-rbz-tag">Embarazo: desde la semana 32, a diario si le gusta · Parto: entre contracciones · Hasta 20 minutos</p></figure>
+<figure class="il-rbz"><h4><i>2</i>Sacudir el manzano: caderas y glúteos</h4>
+<p class="il-rbz-key"><span><i style="background:var(--accent)"></i>Ella</span><span><i style="background:var(--muted)"></i>Tú</span><span><i style="background:var(--warm)"></i>La tela</span></p>
+<div class="views"><div class="v-main"><svg viewBox="0 40 320 170" role="img" aria-label="Vista de lado. Ella a cuatro patas. La tela abraza sus dos glúteos por detrás y la pareja, de rodillas detrás de ella, sujeta los extremos pegados a sus caderas. ">
+<defs><marker id="rbz2-a" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--ink)"/></marker></defs><rect x="4" y="200" width="312" height="3" rx="1.5" style="fill:var(--line)"/>
+<circle cx="66" cy="108" r="13" style="fill:var(--accent)"/><path d="M82 120 L168 120" style="fill:none;stroke:var(--accent);stroke-width:26;stroke-linecap:round;stroke-linejoin:round"/><ellipse cx="126" cy="140" rx="36" ry="23" style="fill:var(--accent)"/><path d="M86 126 L84 197" style="fill:none;stroke:var(--accent);stroke-width:11;stroke-linecap:round;stroke-linejoin:round"/><path d="M168 126 L172 196" style="fill:none;stroke:var(--accent);stroke-width:16;stroke-linecap:round;stroke-linejoin:round"/><path d="M172 196 L224 197" style="fill:none;stroke:var(--accent);stroke-width:12;stroke-linecap:round;stroke-linejoin:round"/>
+<path d="M162 104 Q194 120 176 150" style="fill:none;stroke:var(--warm);stroke-width:14;stroke-linecap:round;stroke-linejoin:round"/>
+<path d="M164 106 L218 122" style="fill:none;stroke:var(--warm);stroke-width:5;stroke-linecap:round;stroke-linejoin:round"/><path d="M176 148 L218 126" style="fill:none;stroke:var(--warm);stroke-width:5;stroke-linecap:round;stroke-linejoin:round"/>
+<path d="M250 140 L246 196 L292 198" style="fill:none;stroke:var(--muted);stroke-width:13;stroke-linecap:round;stroke-linejoin:round"/>
+<path d="M252 140 L248 84" style="fill:none;stroke:var(--muted);stroke-width:24;stroke-linecap:round;stroke-linejoin:round"/>
+<circle cx="246" cy="62" r="12" style="fill:var(--muted)"/>
+<path d="M246 92 L230 118 L218 124" style="fill:none;stroke:var(--muted);stroke-width:9;stroke-linecap:round;stroke-linejoin:round"/>
+<circle cx="216" cy="124" r="6" style="fill:var(--muted)"/>
+</svg></div><div class="v-inset"><svg viewBox="0 0 160 150" role="img" aria-label="Vista desde detrás: la tela pasa por encima de los dos glúteos y los extremos se sujetan a la altura de las caderas. Las flechas indican un meneo de lado a lado, corto y suave.">
+<defs><marker id="rbz2-b" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--ink)"/></marker></defs>
+<path d="M80 30 C42 26 30 60 38 86 C46 108 74 108 80 92 C86 108 114 108 122 86 C130 60 118 26 80 30Z" style="fill:var(--accent)"/>
+<path d="M50 100 L50 144" style="fill:none;stroke:var(--accent);stroke-width:18;stroke-linecap:round;stroke-linejoin:round"/><path d="M110 100 L110 144" style="fill:none;stroke:var(--accent);stroke-width:18;stroke-linecap:round;stroke-linejoin:round"/>
+<path d="M34 62 C60 80 100 80 126 62 L128 88 C100 108 60 108 32 88Z" style="fill:var(--warm);opacity:.9"/>
+<circle cx="28" cy="76" r="8" style="fill:var(--muted)"/><circle cx="132" cy="76" r="8" style="fill:var(--muted)"/>
+<path d="M56 18 L104 18" style="fill:none;stroke:var(--ink);stroke-width:3;stroke-linecap:round;stroke-linejoin:round" marker-end="url(#rbz2-b)" marker-start="url(#rbz2-b)"/>
+</svg><span>Desde detrás: la tela sobre los dos glúteos.</span></div></div>
+<dl><dt>Ella</dt><dd>A cuatro patas, o de pie inclinada hacia delante apoyada en la cama, una silla o una encimera.</dd><dt>La tela</dt><dd>Por encima de los <b>dos glúteos</b>, abrazándolos. Los extremos, sujetos <b>pegados a sus caderas</b>.</dd><dt>Tú</dt><dd>De rodillas o de pie detrás de ella, con los brazos cerca de tu cuerpo.</dd><dt>Movimiento</dt><dd>Un <b>meneo corto y rítmico</b> de lado a lado, como cuando calmas a un bebé meciéndolo. Que los glúteos se muevan, pero que la tela no se arrastre por la piel: nada de serrar.</dd><dt>Presión</dt><dd><b>Nivel 3</b>: la tela abraza y aprieta un poco las caderas. Nunca sacudir fuerte.</dd><dt>Ella debería notar</dt><dd>Que se le aflojan las nalgas y la parte baja de la espalda.</dd></dl><p class="il-rbz-tag">Embarazo: desde la semana 32 · Parto: en cualquier fase · De 10 a 20 minutos · También sin tela, con las manos en sus caderas</p></figure>
+<figure class="il-rbz"><h4><i>3</i>Tamizado de pie, contra la pared</h4>
+<p class="il-rbz-key"><span><i style="background:var(--accent)"></i>Ella</span><span><i style="background:var(--muted)"></i>Tú</span><span><i style="background:var(--warm)"></i>La tela</span></p>
+<div class="views"><div class="v-main"><svg viewBox="0 0 320 210" role="img" aria-label="Vista de lado. Ella de pie, apoyando solo la parte alta de la espalda en la pared, con los pies separados al ancho de las caderas y el culo sin tocar la pared. La tela pasa por detrás de ella, entre su espalda y la pared, desde la altura del sujetador hasta justo debajo del culo. La pareja, de pie delante y mirándola, sujeta los extremos cerca de la parte delantera de su tripa.">
+<defs><marker id="rbz3-a" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--ink)"/></marker></defs><rect x="4" y="200" width="312" height="3" rx="1.5" style="fill:var(--line)"/>
+<rect x="14" y="10" width="14" height="190" style="fill:var(--line)"/>
+<circle cx="52" cy="32" r="13" style="fill:var(--accent)"/>
+<path d="M46 48 L52 128" style="fill:none;stroke:var(--accent);stroke-width:24;stroke-linecap:round;stroke-linejoin:round"/>
+<ellipse cx="66" cy="102" rx="22" ry="25" style="fill:var(--accent)"/>
+<path d="M52 130 L66 199" style="fill:none;stroke:var(--accent);stroke-width:14;stroke-linecap:round;stroke-linejoin:round"/><path d="M50 130 L58 199" style="fill:none;stroke:var(--accent);stroke-width:13;stroke-linecap:round;stroke-linejoin:round"/>
+<path d="M36 64 C30 96 34 128 44 144" style="fill:none;stroke:var(--warm);stroke-width:12;stroke-linecap:round;stroke-linejoin:round"/>
+<path d="M40 70 L176 108" style="fill:none;stroke:var(--warm);stroke-width:5;stroke-linecap:round;stroke-linejoin:round"/><path d="M46 140 L176 116" style="fill:none;stroke:var(--warm);stroke-width:5;stroke-linecap:round;stroke-linejoin:round"/>
+<path d="M232 124 L236 199" style="fill:none;stroke:var(--muted);stroke-width:13;stroke-linecap:round;stroke-linejoin:round"/><path d="M240 124 L248 199" style="fill:none;stroke:var(--muted);stroke-width:13;stroke-linecap:round;stroke-linejoin:round"/>
+<path d="M236 124 L238 66" style="fill:none;stroke:var(--muted);stroke-width:24;stroke-linecap:round;stroke-linejoin:round"/>
+<circle cx="240" cy="44" r="12" style="fill:var(--muted)"/>
+<path d="M232 74 L206 110 L180 112" style="fill:none;stroke:var(--muted);stroke-width:9;stroke-linecap:round;stroke-linejoin:round"/>
+<circle cx="178" cy="112" r="6" style="fill:var(--muted)"/>
+</svg></div><div class="v-inset"><svg viewBox="0 0 160 150" role="img" aria-label="Vista desde arriba: la pared, ella de espaldas a la pared, la tela rodeándola por detrás y los dos extremos hasta las manos de la pareja, que tira de uno y de otro alternando para mover la pelvis de lado a lado.">
+<defs><marker id="rbz3-b" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--ink)"/></marker></defs>
+<rect x="10" y="10" width="140" height="10" style="fill:var(--line)"/>
+<ellipse cx="80" cy="48" rx="34" ry="20" style="fill:var(--accent)"/>
+<path d="M44 44 Q80 18 116 44" style="fill:none;stroke:var(--warm);stroke-width:9;stroke-linecap:round;stroke-linejoin:round"/>
+<path d="M46 46 L62 118" style="fill:none;stroke:var(--warm);stroke-width:5;stroke-linecap:round;stroke-linejoin:round"/><path d="M114 46 L98 118" style="fill:none;stroke:var(--warm);stroke-width:5;stroke-linecap:round;stroke-linejoin:round"/>
+<circle cx="62" cy="122" r="7" style="fill:var(--muted)"/><circle cx="98" cy="122" r="7" style="fill:var(--muted)"/>
+<ellipse cx="80" cy="136" rx="30" ry="10" style="fill:var(--muted)"/>
+<path d="M36 96 L36 70" style="fill:none;stroke:var(--ink);stroke-width:3;stroke-linecap:round;stroke-linejoin:round" marker-end="url(#rbz3-b)"/><path d="M124 70 L124 96" style="fill:none;stroke:var(--ink);stroke-width:3;stroke-linecap:round;stroke-linejoin:round" marker-end="url(#rbz3-b)"/>
+</svg><span>Desde arriba: tiras de un extremo y luego del otro.</span></div></div>
+<dl><dt>Ella</dt><dd>De pie, con los pies separados al ancho de las caderas, el cuerpo bastante recto y <b>solo la parte alta de la espalda</b> apoyada en la pared. El culo no toca la pared.</dd><dt>La tela</dt><dd>Por detrás, entre su espalda y la pared, desde la <b>línea del sujetador hasta justo debajo del culo</b>.</dd><dt>Tú</dt><dd>De pie delante de ella, mirándola, con los extremos a la altura de su tripa.</dd><dt>Movimiento</dt><dd>Tensa la tela y luego tira de un extremo y del otro, alternando, para que la pelvis se mueva de lado a lado con un ritmo agradable.</dd><dt>Presión</dt><dd><b>Nivel 1</b>: tensión justa. Lo que mueve es el ritmo, no la fuerza.</dd><dt>Ella debería notar</dt><dd>Un balanceo suave de la pelvis. A la mayoría de las mujeres les resulta agradable.</dd></dl><p class="il-rbz-tag">Útil cuando ella no puede o no quiere ponerse a cuatro patas · Entre contracciones</p></figure>
+<figure class="il-rbz"><h4><i>4</i>Sentada, para acompasar la respiración</h4>
+<p class="il-rbz-key"><span><i style="background:var(--accent)"></i>Ella</span><span><i style="background:var(--muted)"></i>Tú</span><span><i style="background:var(--warm)"></i>La tela</span></p>
+<div class="views"><div class="v-main"><svg viewBox="0 30 320 180" role="img" aria-label="Vista de lado. Ella sentada al fondo de una silla. La tela pasa por detrás de ella, desde la cintura hasta justo debajo del culo, y sus extremos van hacia delante hasta las manos de la pareja, sentada o de pie frente a ella. Al inspirar, la pareja tira hacia sí; al espirar, suelta despacio.">
+<defs><marker id="rbz4-a" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--ink)"/></marker></defs><rect x="4" y="200" width="312" height="3" rx="1.5" style="fill:var(--line)"/>
+<path d="M30 70 L36 150 L110 150" style="fill:none;stroke:var(--line);stroke-width:8;stroke-linecap:round;stroke-linejoin:round"/><path d="M40 150 L40 198" style="fill:none;stroke:var(--line);stroke-width:6;stroke-linecap:round;stroke-linejoin:round"/><path d="M106 150 L106 198" style="fill:none;stroke:var(--line);stroke-width:6;stroke-linecap:round;stroke-linejoin:round"/>
+<circle cx="62" cy="54" r="13" style="fill:var(--accent)"/>
+<path d="M58 66 L54 136" style="fill:none;stroke:var(--accent);stroke-width:24;stroke-linecap:round;stroke-linejoin:round"/>
+<ellipse cx="76" cy="118" rx="20" ry="20" style="fill:var(--accent)"/>
+<path d="M58 138 L112 140 L114 197" style="fill:none;stroke:var(--accent);stroke-width:15;stroke-linecap:round;stroke-linejoin:round"/>
+<path d="M44 104 C38 120 40 138 52 148" style="fill:none;stroke:var(--warm);stroke-width:12;stroke-linecap:round;stroke-linejoin:round"/>
+<path d="M46 108 L200 118" style="fill:none;stroke:var(--warm);stroke-width:5;stroke-linecap:round;stroke-linejoin:round"/><path d="M54 146 L200 124" style="fill:none;stroke:var(--warm);stroke-width:5;stroke-linecap:round;stroke-linejoin:round"/>
+<path d="M262 140 L258 198" style="fill:none;stroke:var(--line);stroke-width:6;stroke-linecap:round;stroke-linejoin:round"/><path d="M226 140 L276 140" style="fill:none;stroke:var(--line);stroke-width:8;stroke-linecap:round;stroke-linejoin:round"/>
+<path d="M250 136 L214 140 L214 197" style="fill:none;stroke:var(--muted);stroke-width:14;stroke-linecap:round;stroke-linejoin:round"/>
+<path d="M252 136 L254 80" style="fill:none;stroke:var(--muted);stroke-width:24;stroke-linecap:round;stroke-linejoin:round"/>
+<circle cx="254" cy="58" r="12" style="fill:var(--muted)"/>
+<path d="M248 90 L226 120 L204 120" style="fill:none;stroke:var(--muted);stroke-width:9;stroke-linecap:round;stroke-linejoin:round"/>
+<circle cx="202" cy="120" r="6" style="fill:var(--muted)"/>
+<path d="M150 92 L190 92" style="fill:none;stroke:var(--ink);stroke-width:3;stroke-linecap:round;stroke-linejoin:round" marker-end="url(#rbz4-a)"/>
+</svg></div><div class="v-inset"><svg viewBox="0 0 160 150" role="img" aria-label="Esquema del ritmo: al inspirar, la tensión de la tela sube; al espirar, que dura más, baja despacio; luego una pequeña pausa antes de la siguiente inspiración.">
+<line x1="10" y1="110" x2="150" y2="110" style="stroke:var(--line);stroke-width:2"/>
+<path d="M10 110 L34 50 L92 110 L104 110 L126 50 L150 92" style="fill:none;stroke:var(--warm);stroke-width:5;stroke-linecap:round;stroke-linejoin:round"/>
+<path d="M10 120 L34 120" style="fill:none;stroke:var(--accent);stroke-width:6;stroke-linecap:round;stroke-linejoin:round"/><path d="M36 120 L92 120" style="fill:none;stroke:var(--muted);stroke-width:6;stroke-linecap:round;stroke-linejoin:round"/>
+<path d="M104 120 L126 120" style="fill:none;stroke:var(--accent);stroke-width:6;stroke-linecap:round;stroke-linejoin:round"/><path d="M128 120 L150 120" style="fill:none;stroke:var(--muted);stroke-width:6;stroke-linecap:round;stroke-linejoin:round"/>
+</svg><span>Línea naranja: tensión de la tela. Inspira (azul): tensas. Espira (gris), más larga: sueltas despacio.</span></div></div>
+<dl><dt>Ella</dt><dd>Sentada al fondo de una silla.</dd><dt>La tela</dt><dd>Colocada antes de que se siente, por detrás, desde la <b>cintura hasta justo debajo del culo</b>. Los extremos, hacia delante.</dd><dt>Tú</dt><dd>Frente a ella, mirando cómo respira.</dd><dt>Movimiento</dt><dd>Cuando ella <b>inspira</b>, tira de la tela hacia ti. Cuando <b>espira</b>, suelta despacio mientras ella se hunde en la silla. Alarga la soltada y espera un poco antes de volver a tensar: así la espiración se hace más larga y no se acelera.</dd><dt>Presión</dt><dd><b>Nivel 3</b> al inspirar: tensión fuerte, pero sin llegar a levantarla de la silla.</dd><dt>Ella debería notar</dt><dd>Que la tela le marca un ritmo de respiración lento que puede seguir.</dd></dl><p class="il-rbz-tag">La única de las cuatro pensada para usar durante la contracción</p></figure>
+<h3>Hablar mientras lo hacéis</h3>
+<p>Ella es quien sabe si va bien. Acordad las señales antes de empezar, porque en el parto puede no tener ganas de hablar.</p>
+<figure class="il-rbz-senales"><ul class="chips"><li class="ok">«Así»</li><li>«Más suave»</li><li>«Más lento» / «Más rápido»</li><li>«Más firme»</li><li class="stop">«Para»</li></ul><p><b>Sin palabras:</b> dos toques en tu brazo o en el suelo quieren decir <b>para</b>. Tú pregunta «¿así?» al empezar y cada pocos minutos, sin interrumpir una contracción.</p></figure>
+<div class="tbl"><table class="rbz-tbl"><thead><tr><th>Si ella nota…</th><th>Tú…</th></tr></thead><tbody><tr><td>Que la tela roza o le tira de la piel</td><td>Quita holgura: la tela floja arrastra. Muévela con ella, sin deslizarla.</td></tr><tr><td>Que la tela se le clava en las costillas o en el pubis</td><td>Para, recoloca y extiéndela más. En el tamizado, toda la tripa tiene que quedar dentro.</td></tr><tr><td>Que es demasiado fuerte o brusco</td><td>Baja un nivel de presión y haz el movimiento más pequeño y más lento.</td></tr><tr><td>Cansancio en muñecas o rodillas</td><td>Para y que se apoye en cojines, en la pelota o en la cama.</td></tr><tr><td>Que le gusta y se relaja</td><td>Sigue igual. El tiempo lo marca ella.</td></tr><tr><td>Dolor, mareo o cualquier molestia</td><td>Para enseguida y que descanse sentada o de lado.</td></tr></tbody></table></div>
+<div class="dos"><div class="yes"><h3>Va bien si</h3><ul><li>Ella suelta la respiración y relaja la cara.</li><li>El movimiento es suave, como mecer.</li><li>La tela está tensa y no se desliza.</li></ul></div><div class="no"><h3>No lo hagáis, o parad, si</h3><ul><li>Hay <strong>sangrado</strong> o placenta previa.</li><li>Hay <strong>dolor agudo y continuo</strong> (distinto del de las contracciones, que va y viene).</li><li>Ella tiene problemas o cirugía previa de <strong>cadera o espalda</strong>, o dolor pélvico importante (sobre todo para el manzano).</li><li>No le gusta o no se relaja: se para, sin más.</li></ul></div></div>
+<div class="callout">Si la <strong>placenta está en la cara de delante del útero</strong> (placenta anterior, lo pone la ecografía), comentadlo con la matrona antes de hacer el tamizado de la tripa. Y preguntad en la visita al hospital si podéis llevar vuestro rebozo al paritorio.</div>
+<p class="role">tú haces el movimiento, pero ella manda. Ponte siempre cerca de ella para mover con los brazos y no con la espalda, empieza con poca presión y pregunta. Practicadlo antes en casa, en un rato tranquilo: el día del parto ya sabréis cuál le gusta.</p>
+<div class="practice"><p>Esta semana, probad el tamizado de la tripa y el manzano unos minutos cada uno, con las señales acordadas. Que ella diga cuál le alivia más.</p></div>
+<div class="remember"><ul><li>La tela, bien extendida y sin bolsas: en el tamizado, toda la tripa dentro.</li><li>Poca fuerza y ritmo lento: nunca levantar, dar tirones ni sacudir.</li><li>Ella marca la intensidad; si duele o marea, se para.</li></ul></div>
+<p class="src">Fuentes: Royal Berkshire NHS Foundation Trust, Biomechanics for birth (septiembre de 2024); Cardiff and Vale University Health Board, Biomechanics in pregnancy and birth (2024); Davis J., Rebozo in an NHS setting, AIMS Journal 2014, 26(4); Tandoğan Ö. y Oskay Ü., Medicine 2024, 103(35):e39346 (ensayo aleatorizado); Ermiati E. y col., International Journal of Women's Health 2026, 18 (revisión sistemática); protocolo del ensayo ReMaP-POPP, BMJ Open 2025.</p>`);
 
 P("masaje-perineal","b1","Masaje perineal desde la semana 34",6,"p2",`
 <p class="lead">El periné es la zona entre la vagina y el ano, que se estira mucho cuando sale la cabeza del bebé. Masajearlo en las últimas semanas reduce el riesgo de desgarros que necesitan puntos en un primer parto.</p>
